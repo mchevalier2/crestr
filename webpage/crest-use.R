@@ -9,10 +9,10 @@ dat$Continent <- as.factor(dat$Continent)
 dat.unique.site <- unique(dat[, -c(1, 2)])
 dat.unique.study <- unique(dat[, c(1, 2)])
 
-timecov <- rep(0, max(dat.unique.site[, 'End']) / 1000)
+timecov <- rep(0, max(dat.unique.site[, 'End']) / 100)
 pos <- 1
 for(t in seq(50, max(dat.unique.site[, 'End']), by=100)) {
-    timecov[pos] <- sum((dat.unique.site[, 'End'] > t) & (dat.unique.site[, 'Start'] < t))
+    timecov[pos] <- sum((dat.unique.site[, 'End'] >= t) & (dat.unique.site[, 'Start'] < t))
     pos <- pos + 1
 }
 
