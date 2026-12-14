@@ -87,6 +87,8 @@ _Location of real_world crest-based climate reconstructions. All these examples 
 
 - **2026**
     - Escobar-Torrez, K., Ledru, M.-P., Cassino, R. F., Horák-Terra, I., Chevalier, M., Barbosa De Camargo, P., Wainer, I.: Early Holocene wet-cool Cerrado tree corridor. Quaternary Science Reviews, 109851. https://doi.org/10.1016/j.quascirev.2026.109851
+    - Fénisse, G., Chevalier, M., Peyron, O., Bekaert, D. V., Blard, P.-H.: Advancing Last Glacial Maximum paleoclimate reconstructions in Europe using pollen data: a multi-method (mega)biomization approach. Climate of the Past, 22(8), 1507-1536. https://doi.org/10.5194/cp-22-1507-2026
+    - Yi, S., Lee J., Kim, Y., Jun, C.P., Lee, H., Choi, H.W., Lee, S.D., Kim, J.C.: Multiproxy reconstruction of hydroclimate variability, vegetation dynamics, fire activity, and human interactions during the last millennium in inland Korea.Palaeogeography, Palaeoclimatology, Palaeoecology 699, 113991. https://doi.org/10.1016/j.palaeo.2026.113991
 - **2025**
     - Gao, M., You, L., Hu, G., Chevalier, M., Teng, X., Feng, Q., Chen, Y., Jin, F., Yang, R., Zhang, J., 2025. Palynological and geochemical evidence for East Asian monsoon evolution from the northern South China Sea during the middle to late Eocene. Palaeogeography, Palaeoclimatology, Palaeoecology 666, 112837. https://doi.org/10.1016/j.palaeo.2025.112837
     - Chevalier, M., Gosling, W.D., Hooghiemstra, H., Cartapanis, O., Chase, B.M., Kaboth-Bahr, S., 2025. Eccentricity-driven glacial climate variability and its influence on speciation in the tropical Andes. Quaternary Science Advances 18, 100278. https://doi.org/10.1016/j.qsa.2025.100278
